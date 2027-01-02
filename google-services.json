@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "89961059002",
+    "project_id": "astro--royale",
+    "storage_bucket": "astro--royale.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89961059002:android:88c6e373814ab8b990e883",
+        "android_client_info": {
+          "package_name": "Com.astroroyale.game"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "89961059002-nbrnjm3gfloghi0k9lf0ocp6kvnfi59a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnKP0dsykzhAfLT6A4Z4eFtnXlS0Tsd9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "89961059002-nbrnjm3gfloghi0k9lf0ocp6kvnfi59a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
